@@ -2,8 +2,4 @@ kiru he they check  prnscc for more i SWEAR i am working on a better about me IS
 
 be my friend
 
-<p align="left">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31o3uc7zuj6tlyj5k7tswqfzmbju&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true">
-  </a>
-</p>
+<img width="216" height="55" alt="image" src="https://github.com/user-attachments/assets/9cd51723-ca4a-4bd7-8b13-bd3fc8983e90" />
