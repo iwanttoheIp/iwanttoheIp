@@ -1,3 +1,3 @@
 be my friend
 
-<img width="216" height="55" alt="image" src="https://github.com/user-attachments/assets/9cd51723-ca4a-4bd7-8b13-bd3fc8983e90" />
+<img width="527" height="501" alt="image" src="https://github.com/user-attachments/assets/576473c2-9e9c-41d5-a056-6c428170e38e" />
