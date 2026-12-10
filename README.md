@@ -1,5 +1,25 @@
-be my friend\
-ty
+be my friend :)
 
 
-<img width="457" height="73" alt="image" src="https://github.com/user-attachments/assets/6deecb3a-ed55-444f-87c7-1042c0841468" />
+<details>
+<summary>my hospital mates (iwh)</summary>
+
+[@darlingrosehearts](https://github.com/darlingrosehearts/)\
+[@r4ineycandiez](https://github.com/r4ineycandiez/)\
+[@genderlesschild](https://github.com/genderlesschild/)\
+[@orbitalstriked](https://github.com/orbitalstriked)\
+[@ancienturban](https://github.com/ancienturban/)\
+[@pwnedbyskeet](https://github.com/pwnedbyskeet/)\
+@nate\
+[@sinnerofsloth](https://github.com/sinnerofsloth/)\
+@jester\
+[@Grieferslove](https://github.com/Grieferslove/)\
+[@thesinatthesurface](https://github.com/thesinatthesurface/)\
+@byte\
+@novva\
+@lenm\
+[@KaylaPl4yz](https://github.com/KaylaPl4yz/)\
+[@kaisckr](https://github.com/kaisckr)\
+@light
+
+</details>
