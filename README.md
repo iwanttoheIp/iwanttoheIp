@@ -14,7 +14,7 @@ be my friend :)
 [@sinnerofsloth](https://github.com/sinnerofsloth/)\
 @jester\
 [@Grieferslove](https://github.com/Grieferslove/)\
-[@thesinatthesurface](https://github.com/thesinatthesurface/)\
+[@thesinsatthesurface](https://github.com/thesinsatthesurface/)\
 @byte\
 @novva\
 @lenm\
